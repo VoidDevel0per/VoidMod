@@ -1,10 +1,7 @@
 ﻿{
     "changelog":  [
-                      "Updated mod to current full release assemblies.",
-                      "Added a new layer intro and threat music for the layer after Overgrown depths",
-                      "Nerfed thermoregulators",
-                      "Nerfed AEGIS-9 Spawnrates drastically.",
-                      "Halcyon pearl no longer infinitely gives you happiness."
+                      "Updated VoidMod to function without CasualtiesMP needing to be installed.",
+                      "Made minor tweaks to AEGIS-9"
                   ],
     "files":  [
                   {
