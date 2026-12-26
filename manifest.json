@@ -1,8 +1,8 @@
 ﻿{
     "changelog":  [
-                      "Updated VoidMod to function without CasualtiesMP needing to be installed.",
-                      "Added a new event that can occur randomly layers 1-4.",
-                      "Removed Herobrine."
+                      "Fixed floods happening immediately when starting a run.",
+                      "Implemented a new event for Desert and Wasteland layers.",
+                      "Flash Floods should no longer occur past Layer 1 \u0026 2."
                   ],
     "files":  [
                   {
